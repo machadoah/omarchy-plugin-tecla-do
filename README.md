@@ -1,4 +1,4 @@
-# Keyboard Manager
+# Tecla Dó
 
 Gerenciador visual de teclados por dispositivo para o Omarchy Linux, inspirado
 no Logitech Options+. Conecte o teclado, selecione o modelo, veja o mapa físico,
