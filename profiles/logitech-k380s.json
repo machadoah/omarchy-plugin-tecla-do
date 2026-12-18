@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "id": "logitech-k380s",
+  "vendor": "Logitech",
+  "model": "Pebble Keys 2 K380s",
+  "shortName": "K380s",
+  "layoutCode": "US",
+  "transport": ["bluetooth", "usb"],
+  "match": {
+    "vendorId": "046d",
+    "productId": "b377",
+    "inputNames": ["Pebble K380s", "Pebble Keys 2 K380s"],
+    "hyprlandName": "pebble-k380s",
+    "driver": "hid-vivaldi"
+  },
+  "physicalLayout": {
+    "name": "US compacto 65%",
+    "locale": "us",
+    "unitNote": "Larguras em unidades de tecla (1 = tecla comum).",
+    "rows": [
+      {
+        "id": "function",
+        "keys": [
+          { "id": "esc", "label": "Esc", "legend": "fn", "kind": "normal" },
+          { "id": "f1", "label": "1", "legend": "F1", "kind": "shortcut", "shortcut": "easy-switch-1", "native": true },
+          { "id": "f2", "label": "2", "legend": "F2", "kind": "shortcut", "shortcut": "easy-switch-2", "native": true },
+          { "id": "f3", "label": "3", "legend": "F3", "kind": "shortcut", "shortcut": "easy-switch-3", "native": true },
+          { "id": "f4", "label": "desk", "legend": "F4", "kind": "shortcut", "shortcut": "show-desktop", "send": "SUPER + D" },
+          { "id": "f5", "label": "srch", "legend": "F5", "kind": "shortcut", "shortcut": "search", "event": "KEY_SEARCH", "send": "XF86Search", "defaultAction": "omarchy.menu" },
+          { "id": "f6", "label": "back", "legend": "F6", "kind": "shortcut", "shortcut": "browser-back", "native": true, "send": "XF86Back", "positionConfidence": "confirmed-by-user" },
+          { "id": "f7", "label": "dict", "legend": "F7", "kind": "special", "special": "dictation", "positionConfidence": "confirmed-by-user" },
+          { "id": "f8", "label": "emoji", "legend": "F8", "kind": "special", "special": "emoji", "positionConfidence": "confirmed-by-user" },
+          { "id": "f9", "label": "capt", "legend": "F9", "kind": "special", "special": "capture", "positionConfidence": "confirmed-by-user" },
+          { "id": "f10", "label": "play", "legend": "F10", "kind": "media", "shortcut": "play-pause", "native": true, "send": "XF86AudioPlay" },
+          { "id": "f11", "label": "mute", "legend": "F11", "kind": "media", "shortcut": "mute", "native": true, "send": "XF86AudioMute" },
+          { "id": "f12", "label": "vol-", "legend": "F12", "kind": "media", "shortcut": "volume-down", "native": true, "send": "XF86AudioLowerVolume" },
+          { "id": "f13", "label": "vol+", "legend": "Ins", "kind": "media", "shortcut": "volume-up", "native": true, "send": "XF86AudioRaiseVolume" },
+          { "id": "del", "label": "Del", "kind": "normal", "shortcut": "delete", "native": true, "send": "Delete" }
+        ]
+      },
+      {
+        "id": "numbers",
+        "keys": [
+          { "id": "grave", "label": "`", "legend": "~" },
+          { "id": "1", "label": "1", "legend": "!" },
+          { "id": "2", "label": "2", "legend": "@" },
+          { "id": "3", "label": "3", "legend": "#" },
+          { "id": "4", "label": "4", "legend": "$" },
+          { "id": "5", "label": "5", "legend": "%" },
+          { "id": "6", "label": "6", "legend": "^" },
+          { "id": "7", "label": "7", "legend": "&" },
+          { "id": "8", "label": "8", "legend": "*" },
+          { "id": "9", "label": "9", "legend": "(" },
+          { "id": "0", "label": "0", "legend": ")" },
+          { "id": "minus", "label": "-", "legend": "_" },
+          { "id": "equal", "label": "=", "legend": "+" },
+          { "id": "backspace", "label": "⌫", "width": 2, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "qwerty",
+        "keys": [
+          { "id": "tab", "label": "Tab", "width": 1.5, "kind": "modifier" },
+          { "id": "q", "label": "Q" }, { "id": "w", "label": "W" }, { "id": "e", "label": "E" },
+          { "id": "r", "label": "R" }, { "id": "t", "label": "T" }, { "id": "y", "label": "Y" },
+          { "id": "u", "label": "U" }, { "id": "i", "label": "I" }, { "id": "o", "label": "O" },
+          { "id": "p", "label": "P" },
+          { "id": "leftbrace", "label": "[", "legend": "{" },
+          { "id": "rightbrace", "label": "]", "legend": "}" },
+          { "id": "backslash", "label": "\\", "legend": "|", "width": 1.5 }
+        ]
+      },
+      {
+        "id": "home",
+        "keys": [
+          { "id": "caps", "label": "Caps", "width": 1.75, "kind": "modifier" },
+          { "id": "a", "label": "A" }, { "id": "s", "label": "S" }, { "id": "d", "label": "D" },
+          { "id": "f", "label": "F" }, { "id": "g", "label": "G" }, { "id": "h", "label": "H" },
+          { "id": "j", "label": "J" }, { "id": "k", "label": "K" }, { "id": "l", "label": "L" },
+          { "id": "semicolon", "label": ";", "legend": ":" },
+          { "id": "apostrophe", "label": "'", "legend": "\"" },
+          { "id": "enter", "label": "Enter", "width": 2.25, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "zxcv",
+        "keys": [
+          { "id": "leftshift", "label": "Shift", "width": 2.25, "kind": "modifier" },
+          { "id": "z", "label": "Z" }, { "id": "x", "label": "X" }, { "id": "c", "label": "C" },
+          { "id": "v", "label": "V" }, { "id": "b", "label": "B" }, { "id": "n", "label": "N" },
+          { "id": "m", "label": "M" },
+          { "id": "comma", "label": ",", "legend": "<" },
+          { "id": "dot", "label": ".", "legend": ">" },
+          { "id": "slash", "label": "/", "legend": "?" },
+          { "id": "rightshift", "label": "Shift", "width": 2.75, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "bottom",
+        "keys": [
+          { "id": "leftctrl", "label": "Ctrl", "width": 1.25, "kind": "modifier" },
+          { "id": "fn", "label": "Fn", "width": 1, "kind": "modifier" },
+          { "id": "leftmeta", "label": "Start", "legend": "Opt", "width": 1.25, "kind": "modifier" },
+          { "id": "leftalt", "label": "Alt", "legend": "Cmd", "width": 1.25, "kind": "modifier" },
+          { "id": "space", "label": "", "width": 5.5 },
+          { "id": "rightalt", "label": "Alt", "legend": "Cmd", "width": 1.25, "kind": "modifier" },
+          { "id": "rightmeta", "label": "Ctrl", "legend": "Opt", "width": 1.25, "kind": "modifier" },
+          { "id": "left", "label": "◀", "kind": "modifier" },
+          { "id": "dup", "stack": [
+              { "id": "up", "label": "▲", "kind": "modifier" },
+              { "id": "down", "label": "▼", "kind": "modifier" }
+            ] },
+          { "id": "right", "label": "▶", "kind": "modifier" }
+        ]
+      }
+    ]
+  },
+  "fn": {
+    "toggle": "Fn + Esc",
+    "primaryLayer": "atalhos e mídia",
+    "secondaryLayer": "F1–F12",
+    "note": "O firmware decide o que a tecla envia; o plugin apenas representa os dois estados."
+  },
+  "layout": {
+    "recommended": "us",
+    "note": "O K380s tem legendas físicas US. Com o layout br ativo, as teclas digitam símbolos diferentes das legendas (; vira ç, / vira ; etc.)."
+  },
+  "specialKeys": [
+    {
+      "id": "emoji",
+      "name": "Emoji",
+      "icon": "☺",
+      "keyId": "f8",
+      "observed": "Envia Shift + Ctrl + Alt + Super + Space.",
+      "sendGuess": "SUPER + SHIFT + CTRL + ALT + SPACE",
+      "desired": "Abrir o seletor de emojis do Omarchy",
+      "defaultAction": "omarchy.emoji",
+      "status": "confirmed"
+    },
+    {
+      "id": "dictation",
+      "name": "Ditado",
+      "icon": "🎤",
+      "keyId": "f7",
+      "observed": "Envia Super + H.",
+      "sendGuess": "SUPER + H",
+      "desired": "Iniciar/parar ditado (Superwhisper)",
+      "defaultAction": "app.superwhisper",
+      "status": "confirmed"
+    },
+    {
+      "id": "capture",
+      "name": "Captura",
+      "icon": "⛶",
+      "keyId": "f9",
+      "observed": "Envia Super + Shift + S.",
+      "sendGuess": "SUPER + SHIFT + S",
+      "desired": "Executar a captura do Omarchy",
+      "defaultAction": "omarchy.screenshot",
+      "status": "confirmed"
+    }
+  ],
+  "compatibility": {
+    "native": ["easy-switch", "browser-back", "play-pause", "mute", "volume-down", "volume-up", "delete"],
+    "remappable": ["show-desktop", "search", "dictation", "emoji", "capture"],
+    "hardwareLimited": [],
+    "note": "Easy-Switch, voltar, mídia, volume e delete já funcionam nativamente; o plugin não deve recriar esses binds."
+  },
+  "linux": {
+    "driver": "hid-vivaldi",
+    "hidrawVendorCollection": "0xff43",
+    "hidppReportId": "0x11",
+    "functionRowPhysmap": false,
+    "knownKeyCodes": ["KEY_EMOJI_PICKER", "KEY_DICTATE", "KEY_KBD_LAYOUT_NEXT", "KEY_MICMUTE", "KEY_PLAYPAUSE"]
+  },
+  "verification": [
+    "Confirmar F4 (desktop) e F5 (busca) no Linux.",
+    "Confirmar quais controles a HID++ expõe (probe via hidraw)."
+  ]
+}

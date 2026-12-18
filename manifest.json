@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.machadoah.omarchy-plugin-tecla-do",
+  "name": "Keyboard Manager",
+  "version": "0.1.0",
+  "author": "machadoah",
+  "description": "Per-device keyboard profiles, visual key map, special-key remapping and event diagnostics for Omarchy",
+  "kinds": [
+    "panel",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "panel": "Panel.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Keyboard Manager",
+    "description": "Open the keyboard manager: device profiles, key map, remapping and diagnostics",
+    "category": "Tools",
+    "aliases": ["keyboard", "teclado", "k380s", "logitech"],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showLabel": true,
+      "labelOverride": ""
+    },
+    "schema": [
+      {
+        "key": "showLabel",
+        "type": "boolean",
+        "label": "Show keyboard name",
+        "description": "Show the connected keyboard short name next to the icon.",
+        "defaultValue": true
+      },
+      {
+        "key": "labelOverride",
+        "type": "string",
+        "label": "Custom label",
+        "description": "Overrides the detected keyboard name.",
+        "defaultValue": ""
+      }
+    ]
+  },
+  "license": "MIT"
+}

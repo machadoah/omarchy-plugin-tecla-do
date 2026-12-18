@@ -1,0 +1,5 @@
+# Briefing local do projeto: fica fora do versionamento.
+CONTEXT.md
+# Bytecode de helpers Python.
+__pycache__/
+*.pyc

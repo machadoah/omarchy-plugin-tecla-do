@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "generic-us",
+  "vendor": "Genérico",
+  "model": "Teclado US padrão",
+  "shortName": "",
+  "layoutCode": "US",
+  "transport": ["usb", "bluetooth"],
+  "match": {
+    "vendorId": "*",
+    "productId": "*",
+    "inputNames": [],
+    "hyprlandName": "*",
+    "driver": "*"
+  },
+  "physicalLayout": {
+    "name": "US 104 teclas",
+    "locale": "us",
+    "unitNote": "Perfil de fallback para qualquer teclado não identificado. As teclas especiais reais aparecem no diagnóstico.",
+    "rows": [
+      {
+        "id": "function",
+        "keys": [
+          { "id": "esc", "label": "Esc", "kind": "normal" },
+          { "id": "f1", "label": "F1" }, { "id": "f2", "label": "F2" }, { "id": "f3", "label": "F3" },
+          { "id": "f4", "label": "F4" }, { "id": "f5", "label": "F5" }, { "id": "f6", "label": "F6" },
+          { "id": "f7", "label": "F7" }, { "id": "f8", "label": "F8" }, { "id": "f9", "label": "F9" },
+          { "id": "f10", "label": "F10" }, { "id": "f11", "label": "F11" }, { "id": "f12", "label": "F12" },
+          { "id": "print", "label": "PrtSc" }, { "id": "scroll", "label": "ScrLk" }, { "id": "pause", "label": "Pause" }
+        ]
+      },
+      {
+        "id": "numbers",
+        "keys": [
+          { "id": "grave", "label": "`", "legend": "~" },
+          { "id": "1", "label": "1", "legend": "!" }, { "id": "2", "label": "2", "legend": "@" },
+          { "id": "3", "label": "3", "legend": "#" }, { "id": "4", "label": "4", "legend": "$" },
+          { "id": "5", "label": "5", "legend": "%" }, { "id": "6", "label": "6", "legend": "^" },
+          { "id": "7", "label": "7", "legend": "&" }, { "id": "8", "label": "8", "legend": "*" },
+          { "id": "9", "label": "9", "legend": "(" }, { "id": "0", "label": "0", "legend": ")" },
+          { "id": "minus", "label": "-", "legend": "_" }, { "id": "equal", "label": "=", "legend": "+" },
+          { "id": "backspace", "label": "⌫", "width": 2, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "qwerty",
+        "keys": [
+          { "id": "tab", "label": "Tab", "width": 1.5, "kind": "modifier" },
+          { "id": "q", "label": "Q" }, { "id": "w", "label": "W" }, { "id": "e", "label": "E" },
+          { "id": "r", "label": "R" }, { "id": "t", "label": "T" }, { "id": "y", "label": "Y" },
+          { "id": "u", "label": "U" }, { "id": "i", "label": "I" }, { "id": "o", "label": "O" },
+          { "id": "p", "label": "P" },
+          { "id": "leftbrace", "label": "[", "legend": "{" },
+          { "id": "rightbrace", "label": "]", "legend": "}" },
+          { "id": "backslash", "label": "\\", "legend": "|", "width": 1.5 }
+        ]
+      },
+      {
+        "id": "home",
+        "keys": [
+          { "id": "caps", "label": "Caps", "width": 1.75, "kind": "modifier" },
+          { "id": "a", "label": "A" }, { "id": "s", "label": "S" }, { "id": "d", "label": "D" },
+          { "id": "f", "label": "F" }, { "id": "g", "label": "G" }, { "id": "h", "label": "H" },
+          { "id": "j", "label": "J" }, { "id": "k", "label": "K" }, { "id": "l", "label": "L" },
+          { "id": "semicolon", "label": ";", "legend": ":" },
+          { "id": "apostrophe", "label": "'", "legend": "\"" },
+          { "id": "enter", "label": "Enter", "width": 2.25, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "zxcv",
+        "keys": [
+          { "id": "leftshift", "label": "Shift", "width": 2.25, "kind": "modifier" },
+          { "id": "z", "label": "Z" }, { "id": "x", "label": "X" }, { "id": "c", "label": "C" },
+          { "id": "v", "label": "V" }, { "id": "b", "label": "B" }, { "id": "n", "label": "N" },
+          { "id": "m", "label": "M" },
+          { "id": "comma", "label": ",", "legend": "<" },
+          { "id": "dot", "label": ".", "legend": ">" },
+          { "id": "slash", "label": "/", "legend": "?" },
+          { "id": "rightshift", "label": "Shift", "width": 2.75, "kind": "modifier" }
+        ]
+      },
+      {
+        "id": "bottom",
+        "keys": [
+          { "id": "leftctrl", "label": "Ctrl", "width": 1.25, "kind": "modifier" },
+          { "id": "leftmeta", "label": "Super", "width": 1.25, "kind": "modifier" },
+          { "id": "leftalt", "label": "Alt", "width": 1.25, "kind": "modifier" },
+          { "id": "space", "label": "", "width": 6.25 },
+          { "id": "rightalt", "label": "AltGr", "width": 1.25, "kind": "modifier" },
+          { "id": "rightmeta", "label": "Super", "width": 1.25, "kind": "modifier" },
+          { "id": "menu", "label": "☰", "width": 1.25, "kind": "modifier" },
+          { "id": "rightctrl", "label": "Ctrl", "width": 1.25, "kind": "modifier" },
+          { "id": "left", "label": "◀", "kind": "modifier" },
+          { "id": "dup", "stack": [
+              { "id": "up", "label": "▲", "kind": "modifier" },
+              { "id": "down", "label": "▼", "kind": "modifier" }
+            ] },
+          { "id": "right", "label": "▶", "kind": "modifier" }
+        ]
+      }
+    ]
+  },
+  "fn": {
+    "toggle": "",
+    "primaryLayer": "funções do sistema",
+    "secondaryLayer": "",
+    "note": "Depende do firmware do teclado."
+  },
+  "layout": {
+    "recommended": "system"
+  },
+  "specialKeys": [],
+  "compatibility": {
+    "native": [],
+    "remappable": [],
+    "hardwareLimited": [],
+    "note": "Use o diagnóstico para descobrir o que este teclado envia."
+  },
+  "linux": {
+    "driver": "*",
+    "hidrawVendorCollection": "",
+    "hidppReportId": "",
+    "functionRowPhysmap": false,
+    "knownKeyCodes": []
+  },
+  "verification": []
+}
